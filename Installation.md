@@ -1,4 +1,3 @@
-### Installation
 The best way to install the project is to use `pip`.
 1. Select a release from the [releases page](https://github.com/CogWorks/Tetris-AI/releases)
 2. Copy one of links to the release's source code archive
